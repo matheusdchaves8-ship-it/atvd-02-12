@@ -1,0 +1,10 @@
+script
+linha 1: falta de async
+linha 1: ID é declarado, mas seu valor nunca é lido
+linha 2: ID diferente de id 
+linha 7:  "if (resposta.ok)" era para estar negando  "if (!resposta.ok)"
+linha 5 e 11: falta de await
+linh 15: era para ser "catch (error)"
+
+html
+não está linkado
